@@ -1,4 +1,4 @@
-## A Quarto Manuscript Template
+## Sediment Fingerprinting in the WCC
 
-This is a template repo for generating a manuscript from Quarto that accompanies the tutorial at: [Quarto Manuscripts: RStudio](https://quarto.org/docs/manuscripts/authoring/rstudio.html)
+This manuscript is under active development and is not ready for public consumption yet :)
 
