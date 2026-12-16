@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving
+and Interchange DTD v1.2 20190208//EN" "JATS-archivearticle1.dtd">
+
+<article xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" dtd-version="1.2" article-type="other">
+
+<front>
+
+
+<article-meta>
+
+
+<title-group>
+<article-title>Sediment Fingerprinting in WCW</article-title>
+</title-group>
+
+<contrib-group>
+<contrib contrib-type="author" corresp="yes">
+<contrib-id contrib-id-type="orcid">0000-0002-9355-9561</contrib-id>
+<name>
+<surname>Koiter</surname>
+<given-names>Alexander J</given-names>
+</name>
+<string-name>Alexander J Koiter</string-name>
+
+<email>koitera@brandonu.ca</email>
+<role>Primary investigator</role>
+<role>Statistics</role>
+<role vocab="https://credit.niso.org" vocab-term="visualization" vocab-term-identifier="https://credit.niso.org/contributor-roles/visualization/">Visualization</role>
+<role>Author</role>
+<xref ref-type="aff" rid="aff-1">a</xref>
+<xref ref-type="corresp" rid="cor-1">&#x002A;</xref>
+</contrib>
+</contrib-group>
+<aff id="aff-1">
+<institution-wrap>
+<institution>Brandon University, Department of Geography and
+Environment</institution>
+</institution-wrap>
+<addr-line>270 18th St</addr-line>
+<city>Brandon</city>
+<state>MB</state>
+
+<postal-code>R7A 6A9</postal-code>
+
+
+</aff>
+<author-notes>
+<corresp id="cor-1">koitera@brandonu.ca</corresp>
+</author-notes>
+
+
+
+
+
+
+
+
+
+<history></history>
+
+
+
+
+
+
+</article-meta>
+
+</front>
+
+<body>
+
+</body>
+
+<back>
+</back>
+
+
+
+</article>
